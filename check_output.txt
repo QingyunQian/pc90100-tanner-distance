@@ -1,0 +1,34 @@
+rank HX HZ 288 380
+row weights [12, 16]
+Group law, generating lists and central translation OK
+Row-space equality, rank 288 with logical tests 292
+Row-space equality, rank 380 with logical tests 384
+Z witness weight 25, HX syndrome zero, HZ rank 380 -> 381
+target size 4 subsets 495 representatives 255
+target size 5 subsets 792 representatives 396
+target size 6 subsets 924 representatives 472
+target size 7 subsets 792 representatives 396
+target size 8 subsets 495 representatives 255
+X 5 4 sorted degree patterns
+X 6 1 sorted degree patterns
+Z 5 83 sorted degree patterns
+Z 6 30 sorted degree patterns
+Z 7 7 sorted degree patterns
+Z 8 1 sorted degree patterns
+All degree, symmetry-count and ordered split checks passed
+sector size src systems max_dim matches assignments trivial logical_le24 hits25
+X 4 L 126225 13 126225 312405 312405 0 0
+X 5 L 87120 9 4919735 17259067 17259067 0 0
+X 6 L 103840 11 118785333 883270225 883270225 0 0
+X 5 R 87120 9 3297005 14454070 14454070 0 0
+X 6 R 103840 11 69124723 668211430 668211430 0 0
+Z 4 L 126225 19 126225 9042869 3508349 0 0
+Z 5 L 87120 16 33553931 3639965920 1895274891 0 0
+Z 6 L 31152 6 964053143 4195845526 4156927603 0 11
+Z 7 L 26136 7 1609076630 11837683638 11698087914 0 0
+Z 8 L 3825 8 26268195 142298022 123983554 0 0
+Z 5 R 87120 13 38762618 3121836294 1461975280 0 0
+Z 6 R 31152 4 1048921239 3483317079 3448194743 0 71
+Z 7 R 26136 4 1646978332 6930356488 6821669402 0 0
+Z 8 R 3825 4 14170930 104178700 98566597 0 0
+PASS, no logical of weight at most 24 in either sector
